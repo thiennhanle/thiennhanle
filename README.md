@@ -9,8 +9,11 @@ As a Junior, I am interested in gaining hands-on experience through a software e
 
 ## Technical Skills 💻
 Programming Languages: Python, C/C++
+
 Computer Science: Data Structures, Algorithms
+
 IT Skills: Technical Support, Computer Troubleshooting
+
 Career Interest: Business Analytics, Data Analytics, Software Engineering
 
 ## :mailbox: Contact Me
