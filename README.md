@@ -1,5 +1,6 @@
-## Hi there, I'm Thien Nhan 👋
+## Hello, I'm Thien Nhan! 👋
 
+## :technologist: About Me
 Hello, my name is Thien Nhan. Growing up surrounded by advanced technology made me interested in learning how computers and software work. I first started learning Python in high school, which gave me a foundation in programming. This interest led me to study Computer Science at the University of Illinois Chicago where I am learning new programming languages and working on related projects. At UIC, i have been learning programming languages such as C/C++ and studying algorithms and data structures.
 
 Beside studying compute science, I have also volunteered as a math mentor for secondary students. My main responsibility was helping students understand math problems and find ways to solve them. Another experience I had was providing IT support for a clinic, where I assisted staff with technical issues and troubleshooting computers. These experiences improve my communication and teamwork skills. They also taught me how important teamwork is when working on something.
@@ -11,3 +12,7 @@ Programming Languages: Python, C/C++
 Computer Science: Data Structures, Algorithms
 IT Skills: Technical Support, Computer Troubleshooting
 Career Interest: Business Analytics, Data Analytics, Software Engineering
+
+## :mailbox: Contact Me
+gmail: lethiennhan2808@gmail.com
+Phone: (773)-793-0759
