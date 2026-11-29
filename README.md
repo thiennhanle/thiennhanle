@@ -16,7 +16,7 @@ IT Skills: Technical Support, Computer Troubleshooting
 
 Career Interest: Business Analytics, Data Analytics, Software Engineering
 
-## : : My Projects
+## :bar_chart: My Projects
 
 ## :mailbox: Contact Me
 email: lethiennhan2808@gmail.com
