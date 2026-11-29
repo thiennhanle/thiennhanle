@@ -7,7 +7,7 @@ Beside studying compute science, I have also volunteered as a math mentor for se
 
 As a Junior, I am interested in gaining hands-on experience through a software engineering internship. I want to apply what i have learned in class to real-world projects and improve my programming skills. I am also interested in business analytics because I want to understand how data and technology can help business make decisions. My goal from now until graduate is to continue developing my technical skills as well as my soft skills. I hope to use my knowledge and experience to prepare for my future career.
 
-## Technical Skills 💻
+## :Computer: Technical Skills 
 Programming Languages: Python, C/C++
 
 Computer Science: Data Structures, Algorithms
@@ -18,4 +18,5 @@ Career Interest: Business Analytics, Data Analytics, Software Engineering
 
 ## :mailbox: Contact Me
 gmail: lethiennhan2808@gmail.com
+
 Phone: (773)-793-0759
