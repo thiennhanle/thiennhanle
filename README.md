@@ -17,7 +17,8 @@ IT Skills: Technical Support, Computer Troubleshooting
 Career Interest: Business Analytics, Data Analytics, Software Engineering
 
 ## :bar_chart: My Projects
-
+### [To-Do List Tracker](https://github.com/thiennhanle/To-Do-List_Tracker)
+A command-line task management application built in C that allows users to add, check/uncheck, delete, and save daily tasks.
 
 ## :mailbox: Contact Me
 email: lethiennhan2808@gmail.com
