@@ -20,6 +20,9 @@ Career Interest: Business Analytics, Data Analytics, Software Engineering
 ### [To-Do List Tracker](https://github.com/thiennhanle/To-Do-List_Tracker)
 A command-line task management application built in C that allows users to add, check/uncheck, delete, and save daily tasks.
 
+### [Spelling Bee Solver](https://github.com/thiennhanle/Spelling-Bee-Showcase)
+A command-line word puzzle game built in C using dynamic memory allocation, recursion, binary search, and brute-force search algorithms.
+
 ## :mailbox: Contact Me
 email: lethiennhan2808@gmail.com
 
